@@ -1,1 +1,0 @@
-# simbashlog-notifiers
